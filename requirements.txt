@@ -1,0 +1,30 @@
+
+# ── Core ──────────────────────────────────────────────────────────────────────
+python==3.9.16
+
+# ── Data handling ─────────────────────────────────────────────────────────────
+numpy>=1.23
+pandas>=1.5
+openpyxl>=3.0          # Required for reading .xlsx files with pandas
+
+# ── Machine Learning ──────────────────────────────────────────────────────────
+scikit-learn>=1.1
+joblib>=1.2
+
+# ── Deep Learning ─────────────────────────────────────────────────────────────
+tensorflow>=2.10       # GPU support via CUDA; falls back to CPU automatically
+keras>=2.10
+
+# ── Astronomy / Light Curves ──────────────────────────────────────────────────
+lightkurve>=2.4        # Download and process stellar light curves from MAST
+
+# ── Computer Vision ───────────────────────────────────────────────────────────
+opencv-python>=4.6
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+matplotlib>=3.6
+seaborn>=0.12
+
+# ── Notebook environment ──────────────────────────────────────────────────────
+jupyter>=1.0
+ipykernel>=6.0
